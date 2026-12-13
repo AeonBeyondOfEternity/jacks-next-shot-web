@@ -7,7 +7,7 @@ import {
 } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
 const FIREBASE_WEB_CONFIG = {
-  apiKey: "AIzaSyAQV6VQl0r6K9dHhfdXY17aJ9KBoaLuL1E",
+  apiKey: "AIzaSyCIzJbGbD78pM7KTb0HYPYyQEl1Bgr04as",
   authDomain: "jacks-next-shot.firebaseapp.com",
   projectId: "jacks-next-shot",
   storageBucket: "jacks-next-shot.firebasestorage.app",
